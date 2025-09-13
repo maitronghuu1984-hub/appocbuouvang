@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "OCBUOUVANGAI",
+    "slug": "OCBUOUVANGAI",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.maitronghuu.OCBUOUVANGAI",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyB2gMYQ7ZQGgKCYDTnVj0XJucSA9qV63ik"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "72029751-7054-49b4-a7b3-8a4e936b8e20"
+      }
+    }
+  }
+}
